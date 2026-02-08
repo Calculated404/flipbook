@@ -1,0 +1,21 @@
+# Flipbook Maker - Root .gitignore
+
+# Storage directories
+storage/
+
+# Docker volumes
+postgres_data/
+backend_storage/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
